@@ -23,5 +23,6 @@
     "semver",
     "ts-jest",
     "typescript"
-  ]
+  ],
+  "enabledManagers": ["npm"]
 }
