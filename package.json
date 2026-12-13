@@ -75,26 +75,26 @@
     "@forsakringskassan/eslint-config-cli": "15.14.7",
     "@forsakringskassan/eslint-config-jest": "15.14.2",
     "@forsakringskassan/eslint-config-typescript": "15.14.0",
-    "@html-validate/commitlint-config": "4.3.3",
+    "@html-validate/commitlint-config": "4.4.1",
     "@html-validate/jest-config": "3.18.6",
-    "@html-validate/plugin-template": "1.2.20",
+    "@html-validate/plugin-template": "1.3.0",
     "@html-validate/prettier-config": "4.1.24",
-    "@html-validate/release-scripts": "7.7.0",
+    "@html-validate/release-scripts": "7.8.0",
     "@jest/globals": "30.5.2",
-    "@tsconfig/node22": "22.0.7",
+    "@tsconfig/node22": "22.0.8",
     "@tsconfig/strictest": "2.0.9",
     "@types/estree": "1.0.11",
-    "@types/node": "22.20.7",
+    "@types/node": "22.20.8",
     "@types/semver": "7.8.0",
     "@typescript/native": "npm:typescript@7.0.2",
-    "cloneman": "1.32.0",
+    "cloneman": "1.33.0",
     "dts-bundle-generator": "10.0.0",
     "esbuild": "0.28.2",
     "html-validate": "11.28.0",
     "husky": "9.1.7",
     "jest": "30.5.2",
     "jest-environment-jsdom": "30.5.2",
-    "npm-pkg-lint": "5.5.1",
+    "npm-pkg-lint": "5.6.8",
     "semver": "7.8.6",
     "ts-jest": "29.4.15",
     "typescript": "npm:@typescript/typescript6@6.0.2"
@@ -106,10 +106,10 @@
     "node": "^22.20 || ^24.8 || >= 26"
   },
   "cloneman": {
-    "version": "1.2.20",
+    "version": "1.3.0",
     "template": "@html-validate/plugin-template",
     "parameters": {},
-    "fileHash": "8e86362d7f7c1477b9b5208b62f46dfab4c6c93fa06b2561dcffdaf0cf41ed32"
+    "fileHash": "534937f4fd00df797565cee7a385c1a8ecca5b29d676c963784c4ff64c602738"
   },
   "externalDependencies": [
     "@html-validate/plugin-utils"
