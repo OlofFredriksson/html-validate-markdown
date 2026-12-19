@@ -71,7 +71,7 @@
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "0.18.5",
-    "@forsakringskassan/eslint-config": "15.14.13",
+    "@forsakringskassan/eslint-config": "15.15.1",
     "@forsakringskassan/eslint-config-cli": "15.15.0",
     "@forsakringskassan/eslint-config-jest": "15.15.0",
     "@forsakringskassan/eslint-config-typescript": "15.14.0",
