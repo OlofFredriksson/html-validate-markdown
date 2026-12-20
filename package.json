@@ -74,7 +74,7 @@
     "@forsakringskassan/eslint-config": "15.15.1",
     "@forsakringskassan/eslint-config-cli": "15.15.0",
     "@forsakringskassan/eslint-config-jest": "15.15.0",
-    "@forsakringskassan/eslint-config-typescript": "15.14.0",
+    "@forsakringskassan/eslint-config-typescript": "15.15.0",
     "@html-validate/commitlint-config": "4.4.1",
     "@html-validate/jest-config": "3.18.6",
     "@html-validate/plugin-template": "1.3.0",
